@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi there, I'm Lynn H Salim! 👋
+### Computer Science Student | Aspiring Software Engineer
 
-<!--
-**LSalim423/LSalim423** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a Computer Science student passionate about systems programming, data structures, and modern web applications. Currently building projects with C++, Web Development tools, and MATLAB.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Technical Skills
+- **Languages:** C++,Java, Visual Basic(VB.NET) JavaScript, HTML5, CSS3, MATLAB
+- **Developer Tools:** Git, GitHub, VS Code
+
+---
+### 📚 What I'm Working On Right Now
+- 💻 Practicing core data structures and object-oriented concepts in C++ and Java.
+- 🌐 Building my very first static web pages using HTML and CSS.
+- 📊 Learning mathematical computing and system simulations using MATLAB.
+- ⚙️ Figuring out version control and setting up my clean GitHub workflow!
+
